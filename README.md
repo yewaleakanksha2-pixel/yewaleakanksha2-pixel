@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋 I'm Akanksha
 
-<!--
-**yewaleakanksha2-pixel/yewaleakanksha2-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student  
+💻 Aspiring Software Developer  
+🌱 Learning new technologies  
+🚀 Building projects and growing every day
 
-Here are some ideas to get you started:
+## 💻 About Me
+- I'm passionate about coding and technology.
+- I love learning new things.
+- I'm working towards becoming a Software Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies
+- Python
+- Java
+- HTML
+- CSS
+- Dashboard development
+
+## 🎯 My Goals
+- Improve my coding skills
+- Build amazing projects
+- Become a successful Software Engineer
+
+✨ Thanks for visiting my profile!
